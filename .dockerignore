@@ -1,0 +1,17 @@
+**/.dockerignore
+**/.git
+**/.gitignore
+**/.vs
+**/.vscode
+**/.idea
+**/bin
+**/obj
+**/out
+**/publish
+**/*.user
+**/*.suo
+**/.DS_Store
+Dockerfile*
+docker-compose*
+README.md
+LICENSE
